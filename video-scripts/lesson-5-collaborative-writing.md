@@ -15,3 +15,5 @@ A I also helps with delegation. If you're assigning writing tasks, use A I to cr
 One important note. When collaborating, be transparent about A I use if your team or organization expects it. Clear communication builds trust.
 
 A I doesn't replace human collaboration. It enhances it by handling tedious tasks so your team can focus on ideas.
+
+And if you want a home base for your writing and A I journey, that's what writingIO is here for. We've built a place where you can access the best A I tools, learn at your own pace, and actually get help when you need it. No jumping between platforms. No figuring it out alone. Just powerful tools, thoughtful courses, and real people you can reach out to anytime. We built writingIO because we believe everyone should be able to write confidently with A I. Come see what we've created. We think you'll like it here.
